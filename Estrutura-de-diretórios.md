@@ -1,0 +1,28 @@
+## Estrutura de diretórios 
+#### `./backend`
+* `./scr`
+  * `./controllers`
+  * `./utils`
+  * `./database`
+      * `./migration`
+* `./tests`
+  * `./integration`
+  * `./unit`
+#### `./frontend`
+* `./public`
+* `./scr`
+    * `./assets`
+    * `./pages`
+        * `./Logon`
+        * `./NewIncident`
+        * `./Profile`
+        * `./Register`
+    * `./services`
+#### `./mobile`
+* `./assets`
+* `./scr`
+    * `./assets`
+    * `./pages`
+        * `./Detail`
+        * `./Incidents`
+    * `./services`
