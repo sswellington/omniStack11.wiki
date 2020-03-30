@@ -1,5 +1,4 @@
-# Mobile 
-## React Native
+ ## React Native
 
 ### Emulador 
 * Direto no celular: instalar o app `expo` no android
